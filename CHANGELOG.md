@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.1.0] - 2026-12-25
+
+### feat
+- `LocalDataManager` is created as soon as the container is built (`NonLazy`) and implements `IDisposable`.
+- The installer is marked `[Preserve]`.
+- `Initialize` and `Dispose` write a log message.
+
+### docs
+- README describes the manager lifecycle.
+
 ## [1.0.2] - 2026-12-25
 
 ### Changed
