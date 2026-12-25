@@ -28,7 +28,7 @@ Add the scoped registries to `Packages/manifest.json`, then add the package:
     }
   ],
   "dependencies": {
-    "com.wtfgames.hephaestus.localdata": "1.0.2"
+    "com.wtfgames.hephaestus.localdata": "1.1.0"
   }
 }
 ```
@@ -43,6 +43,10 @@ public override void InstallBindings()
     HephaestusLocalDataManagerInstaller.Install(Container);
 }
 ```
+
+The installer binds a single `LocalDataManager` and creates it as soon as the container is built
+(`NonLazy`), even if nothing has requested it yet. The installer is marked `[Preserve]`, so managed
+code stripping doesn't remove it.
 
 ## Usage
 
@@ -86,6 +90,9 @@ public class PlayerWallet
 - Every `Save...` call writes to disk with `PlayerPrefs.Save()`, so don't call it every frame.
 - The optional `callback` of a `Save...` method runs synchronously, after the write.
 - `DeleteData` does nothing when the key is missing.
+- The manager logs `Initialize LocalDataManager` when Zenject initializes it and
+  `Dispose LocalDataManager` when its container is disposed. Both messages also appear in release
+  builds.
 
 ## License
 

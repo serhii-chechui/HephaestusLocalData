@@ -3,11 +3,19 @@ using UnityEngine;
 using Zenject;
 
 namespace HephaestusMobile.LocalData {
-    public class LocalDataManager : ILocalDataManager, IInitializable {
-        
+    public class LocalDataManager : IInitializable, IDisposable, ILocalDataManager {
+        public LocalDataManager()
+        {
+        }
+
         public void Initialize()
         {
-            
+            Debug.Log("<color=green>Initialize LocalDataManager</color>");
+        }
+        
+        public void Dispose()
+        {
+            Debug.Log("<color=red>Dispose LocalDataManager</color>");
         }
 
         #region ILocalDataManager
