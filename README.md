@@ -28,7 +28,7 @@ Add the scoped registries to `Packages/manifest.json`, then add the package:
     }
   ],
   "dependencies": {
-    "com.wtfgames.hephaestus.localdata": "1.0.2"
+    "com.wtfgames.hephaestus.localdata": "1.1.0"
   }
 }
 ```

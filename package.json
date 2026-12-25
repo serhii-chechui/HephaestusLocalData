@@ -1,6 +1,6 @@
 {
   "name": "com.wtfgames.hephaestus.localdata",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "license": "MPL-2.0",
   "displayName": "Hephaestus Local Data",
   "description": "Hephaestus Local Data is a part of the Hephaestus Core framework that helps operate with local data.",
